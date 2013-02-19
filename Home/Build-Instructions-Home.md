@@ -2,6 +2,7 @@
 
 Use the following guide to help you install and set up your instance of OWF.
 
+* [Build Instructions](https://github.com/ozoneplatform/owf/wiki/Build-Instructions)
 * [Installation Instructions](OWF-7-Installation-Instructions)   
 * [Build Base](OWF-7-Build-Base)
 * [Clustering an OWF Environment](OWF-7-Clustering-an-OWF-Environment)
