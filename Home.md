@@ -32,7 +32,7 @@ The Configuration Guide explains basic OWF architectures, and provides instructi
 [Upgrade Instructions](https://github.com/ozoneplatform/owf/wiki/Upgrade-Instructions-Home)<br>
 Information about upgrading from earlier versions of OWF. 
 
-[Configuring Help Content](https://github.com/ozoneplatform/owf/wiki/Owf-7-Instructions-for-Configuring-Help-Content)<br>
+[Configuring Help Content](https://github.com/ozoneplatform/owf/wiki/OWF-7-Instructions-for-Configuring-Help-Content)<br>
 A one-page overview explaining how to configure help within OWF. 
 
 ##Developing Widgets for OWF
