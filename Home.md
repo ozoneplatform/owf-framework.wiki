@@ -43,8 +43,6 @@ The Developer's Guide provides instructions for creating, customizing and integr
 [OWF Community Support Team](https://github.com/ozoneplatform/owf/wiki/Support-Guidance)
 Contact information and guidance
 
-Repository of Community Troubleshooting Answers [link forthcoming]
+Repository of Community Troubleshooting Answers 
 
-
-* [Support Guidance](https://github.com/ozoneplatform/owf/wiki/Support-Guidance)
 * [Running OWF in JBoss](https://github.com/ozoneplatform/owf/wiki/Running-OWF-in-JBoss)
