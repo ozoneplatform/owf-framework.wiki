@@ -24,9 +24,11 @@ The Silverlight example is packaged as a Visual Studio solution (\* **.sln**) an
 
 1. Open the solution file and use Visual Studio to run and debug the application. By default, it will try to pick up OWF scripts on localhost.
 2. Change the **OWFSilverlightDemoTestPage.aspx** and the **OWFSilverlightDemoTestPage.html** files to reflect the local OWF server: 
+
 ```html
         <script type="text/javascript" language="javascript" src="https://localhost:8443/owf/js-min/owf-widget-min.js"></script>
 ```
+
 3. Replace all occurrences of `https://servername:port` with the name of the server where OWF is running, for example, `https://www.yourcompany.com:8443`. Additionally, be sure to verify that the windowname library paths point to the local installation.
 
 #3   Known Issues
