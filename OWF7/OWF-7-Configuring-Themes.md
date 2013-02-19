@@ -8,7 +8,7 @@ Since the OWF 4 redesign, one line of code can change the overall color of OWF. 
 The default theme is named OWF. To change the default theme, change the `defaultTheme` value in the **apache-tomcat-7.0.21/lib/OwfConfig.groovy** file. 
 
 #3 Creating and Modifying Themes
-OWF uses Compass, an open-source CSS stylesheet framework built on top of the SASS family of stylesheet languages. Two languages comprise SASS. OWF uses SCSS, the newer of the two languages. SCSS is a superset of CSS. It compiles into CSS. Compass is a framework for managing large SASS projects as well as augmenting and managing the SASS compilation process.  For more information, see the [SASS and Compass guide](http://compass-style.org/ and http:/sass-lang.com/).
+OWF uses Compass, an open-source CSS stylesheet framework built on top of the SASS family of stylesheet languages. Two languages comprise SASS. OWF uses SCSS, the newer of the two languages. SCSS is a superset of CSS. It compiles into CSS. Compass is a framework for managing large SASS projects as well as augmenting and managing the SASS compilation process.  For more information, see the [Compass](http://compass-style.org/) and [SASS] (http:/sass-lang.com/).
 
 ##Prerequisites
 To create and modify themes, the developer will need: 
