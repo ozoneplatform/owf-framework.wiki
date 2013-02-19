@@ -7,4 +7,4 @@
     * [[Upgrade Instructions|Upgrade-Instructions-Home]]
     * [[Configuring Help Content|OWF-7-Instructions-for-Configuring-Help-Content]]
 * [[Widget Developer's Guide|Widget-Developer's-Guide-Home]]
-* [[Support Guidance|SupportGuidance]]
+* [[Support Guidance|https://github.com/ozoneplatform/owf/wiki/Support-Guidance]]
