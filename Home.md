@@ -1,4 +1,4 @@
-![OZONE Widget Framework Banner](OWFImages/OWF7/OZONE_widget_framework_banner.png)
+![OZONE Widget Framework Banner](https://github.com/ozoneplatform/owf/OWFImages/OWF7/OZONE_widget_framework_banner.png)
 
 ##OWF Overview
 OWF allows users to easily access their online tools (widgets) from one location. This user-customized framework is ideal for organizing and arranging widgets that are essential in a user's workflow. Workflow function increases through OWF's ability to configure applications to interact with each other. Lastly, OWF makes it easy to share tools and resources between users and groups.
