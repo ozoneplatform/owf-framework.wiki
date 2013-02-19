@@ -13,7 +13,9 @@ The accordion layout currently has a propensity to enter an unexpected state whe
 
 **Java Applet Widgets always sit on top of other widgets (z-index issue).**
 
-There is a documented issue with Java applets not obeying proper z-indexing; the effect being that an applet will appear over everything else in OWF.
+There is a documented issue with Java applets not obeying proper z-indexing; the effect being that an applet will appear over everything else in OWF:
+
+http://bugs.sun.com/bugdatabase/view_bug.do;jsessionid=6a434ce1408465ffffffff87e84af5d233a32?bug_id=6646289
 
 **Flex Widgets always sit on top of other widgets (z-index issue).**
 

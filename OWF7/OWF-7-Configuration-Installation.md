@@ -65,7 +65,7 @@ In Firefox, this menu is accessed via Tools -> Options -> Advanced -> Encryption
 ##Custom Installation
 OWF can be customized to run in a variety of environments. The following sections detail how to change default database settings and set up security.
 
-> _Note: If OWF 7 is being installed as an upgrade, please see [Prior to OWF 6](Prior-to-OWF-6)._
+> _Note: If OWF 7 is being installed as an upgrade, please see [Prior to OWF 6](/ozoneplatform/owf/wiki/OWF-7-Prior-to-OWF-6)._
 
 #3  Database Setup
 While the full extent of administering databases is outside the scope of this guide, this section provides information on how to work with databases for OWF.
