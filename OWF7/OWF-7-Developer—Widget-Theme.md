@@ -48,7 +48,7 @@ If a widget includes themes separate from the OWF themes, use the other theme’
 #3   Additional Considerations
 ##Accessing Theme Information from JavaScript
 
-It is also possible to use JavaScript to find the `themeName` and `themeType`.  See the example below:
+It is also possible to use JavaScript to find the theme types.  See the example below:
 
 ```javascript
         var themeInfo = OWF.getCurrentTheme();
@@ -56,15 +56,15 @@ It is also possible to use JavaScript to find the `themeName` and `themeType`.  
         /* themeInfo looks like:
          *  {
          *    //name of the theme
-         *    name: 'theme-name',
+         *    themeName: 'theme-name',
          *
          *    //describes color contrast of the theme.  This may be one of 3 values:
          *    // 'standard' (colors provide no special contrast)
          *    // 'black-on-white' (black on white color contrast)
          *    // 'white-on-black' (white on black color contrast)
-         *    contrast: 'black-on-white',
+         *    themeContrast: 'black-on-white',
          *
          *    //this field is a number of the fontSize in pixels
-         *    fontSize: 12
+         *    themeFontSize: 12
          *  }
 ```
