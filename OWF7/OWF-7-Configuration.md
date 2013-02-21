@@ -519,7 +519,7 @@ All references to the CAS and OWF must match the settings of the current install
     <tr>
       <td>serviceProperties.<br>Service </td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurityCheckLocation} <br><i>(e.g. https://servername:port /owf/<br>j_spring_cas_security_check)</i>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurity<br>CheckLocation} <br><i>(e.g. https://servername:port /owf/<br>j_spring_cas_security_check)</i>
 </td>
     </tr>
     <tr>
@@ -531,7 +531,7 @@ All references to the CAS and OWF must match the settings of the current install
     <tr>
       <td>ticketValidatorFactory.<br>proxyCallbackUrl</td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br><i>(e.g. https://servername:port/prefs/<br>secure/receptor)</i>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecure<br>ReceptorLocation} <br><i>(e.g. https://servername:port/prefs/<br>secure/receptor)</i>
 </td>
     </tr>
 </table>
