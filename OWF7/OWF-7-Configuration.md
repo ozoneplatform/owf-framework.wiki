@@ -511,27 +511,27 @@ All references to the CAS and OWF must match the settings of the current install
       <th>Example</th>
     </tr>
     <tr>
-      <td>casProcessingFilterEntryPoint.loginUrl</td>
+      <td>casProcessingFilterEntryPoint.<br>loginUrl</td>
       <td>Must point to the<br> CAS login page.</td>
       <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLoginLocation} <br><i>(e.g. https://servername:port/cas/login)</i>
 </td>
     </tr>
     <tr>
-      <td>serviceProperties.Service </td>
+      <td>serviceProperties.<br>Service </td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurity<br>CheckLocation} <br><i>(e.g. https://servername:port /owf/<br>j_spring_cas_security_check)</i>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurityCheckLocation} <br><i>(e.g. https://servername:port /owf/<br>j_spring_cas_security_check)</i>
 </td>
     </tr>
     <tr>
-      <td>ticketValidatorFactory.casServiceUrl</td>
+      <td>ticketValidatorFactory.<br>casServiceUrl</td>
       <td>Must point to the<br> CAS server.</td>
       <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverName}
 <br><i>(e.g. https://servername:port/cas)</i></td>
     </tr>
     <tr>
-      <td>ticketValidatorFactory.proxyCallbackUrl</td>
+      <td>ticketValidatorFactory.<br>proxyCallbackUrl</td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecure<br>ReceptorLocation} <br><i>(e.g. https://servername:port/prefs/<br>secure/receptor)</i>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br><i>(e.g. https://servername:port/prefs/<br>secure/receptor)</i>
 </td>
     </tr>
 </table>
