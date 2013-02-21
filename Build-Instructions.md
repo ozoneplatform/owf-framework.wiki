@@ -16,43 +16,58 @@ OWF Development requires the use of the Java Development Kit (JDK), Apache Ant, 
 **Table: OWF Development Tools and Version Numbers**
 
 <table>
- <tr> 
-<th>Application</th>
-<th>JDK</th>
-<th>ANT</th>
-<th>Ant Contrib</th>
-<th>GRAILS</th>
-<th>RUBY</th>
-<th>RubyGem*</th>
-<th>COMPASS*</th>
-<th>SASS*</th>
-<th>GROOVY</th>
-</tr>
-<tr> 
-<td> OWF 6 </td>
-<td> 1.6 </td>
-<td> 1.8 </td>
-<td> 1.0b3 </td>
-<td> 1.3.7 </td>
-<td> 1.9.2 </td>
-<td> 1.8.16 </td>
-<td> 0.11.3 </td>
-<td> 3.1.3 </td>
-<td> 1.8.8 </td>
-</tr>
-<tr> 
-<td> OWF 7 </td>
-<td> 1.6 </td>
-<td> 1.8.3 </td>
-<td> 1.0b3 </td>
-<td> 1.3.7 </td>
-<td> 1.9.2 </td>
-<td> 1.8.16 </td>
-<td> 0.11.3 </td>
-<td> 3.1.3 </td>
-<td> 1.8.8 </td>
-</tr>
+ <tr>
+    <th>Application</th>
+    <th> OWF 6 </th>
+    <th> OWF 7 </th> 
+ </tr>
+ <tr>
+   <td>JDK</td>
+   <td>1.6</td>
+   <td>1.6</td>
+ </tr>
+ <tr>
+   <td>ANT</td>
+   <td>1.8</td>
+   <td>1.8.3</td>
+ </tr>
+ <tr>
+   <td>Ant Contrib</td>
+   <td>1.0b3</td>
+   <td>1.0b3</td>
+ </tr>
+ <tr>
+   <td>GRAILS</td>
+   <td>1.3.7</td>
+   <td>1.3.7</td>
+ </tr>
+ <tr>
+   <td>RUBY</td>
+   <td>1.9.2</td>
+   <td>1.9.2</td>
+ </tr>
+ <tr>
+   <td>RubyGem*</td>
+   <td>1.8.16</td>
+   <td>1.8.16</td>
+ </tr>
+ <tr>
+   <td>COMPASS*</td>
+   <td>0.11.3</td>
+   <td>0.11.3</td>
+ </tr>
+ <tr>
+   <td>SASS*</td>
+   <td>3.1.3</td>
+   <td>3.1.3</td>
+ </tr>
+ <tr>
+   <td>GROOVY</td>
+   <td>1.8.8</td>
+   <td>1.8.8</td>
+ </tr>
 </table>
+
 </br>
 
 > *RubyGem is provided by the Ruby Installation. The Sass and Compass configuration is described in the section <b>Configuring Ruby Gems (Sass and Compass)</b>.
