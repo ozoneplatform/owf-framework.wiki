@@ -512,26 +512,26 @@ All references to the CAS and OWF must match the settings of the current install
     </tr>
     <tr>
       <td>casProcessingFilterEntryPoint.loginUrl</td>
-      <td>Must point to the CAS login page.</td>
-      <td>https://${ozone.host}:${ozone.port}/${ozone.cas.serverLoginLocation} (e.g. https://servername:port/cas/login)
+      <td>Must point to the<br> CAS login page.</td>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLoginLocation} <br>(e.g. https://servername:port/cas/login)
 </td>
     </tr>
     <tr>
       <td>serviceProperties.Service </td>
-      <td>Must point to the OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/${ozone.cas.owf.jSpringCasSecurityCheckLocation} (e.g. https://servername:port /owf/j_spring_cas_security_check)
+      <td>Must point to the<br> OWF web server.</td>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurityCheckLocation} <br>(e.g. https://servername:port /owf/j_spring_cas_security_check)
 </td>
     </tr>
     <tr>
       <td>ticketValidatorFactory.casServiceUrl</td>
-      <td>Must point to the CAS server.</td>
-      <td>https://${ozone.host}:${ozone.port}/${ozone.cas.serverName}
-(e.g. https://servername:port/cas) </td>
+      <td>Must point to the<br> CAS server.</td>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverName}
+<br>(e.g. https://servername:port/cas) </td>
     </tr>
     <tr>
       <td>ticketValidatorFactory.proxyCallbackUrl</td>
-      <td>Must point to the OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/${ozone.cas.owf.serverSecureReceptorLocation} (e.g. https://servername:port/prefs/secure/receptor)
+      <td>Must point to the<br> OWF web server.</td>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br>(e.g. https://servername:port/prefs/secure/receptor)
 </td>
     </tr>
 </table>
@@ -546,9 +546,9 @@ All references to the CAS and OWF must match the settings of the current install
     </tr>
     <tr>
       <td>OzoneLogoutSuccessHandler/constructor-arg/index=1</td>
-      <td>Must point to the CAS logout page.</td>
-      <td>https://${ozone.host}:${ozone.port}/${ozone.cas.serverLogoutLocation}
-(e.g. https://servername:port/cas/logout)
+      <td>Must point to the<br> CAS logout page.</td>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLogoutLocation}
+<br>(e.g. https://servername:port/cas/logout)
 </td>
     </tr>
 </table>
