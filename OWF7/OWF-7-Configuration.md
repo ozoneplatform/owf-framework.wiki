@@ -531,7 +531,7 @@ All references to the CAS and OWF must match the settings of the current install
     <tr>
       <td>ticketValidatorFactory.proxyCallbackUrl</td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br><i>(e.g. https://servername:port/prefs/secure/receptor)</i>
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecure<br>ReceptorLocation} <br><i>(e.g. https://servername:port/prefs/<br>secure/receptor)</i>
 </td>
     </tr>
 </table>
@@ -545,7 +545,7 @@ All references to the CAS and OWF must match the settings of the current install
       <th>Example</th>
     </tr>
     <tr>
-      <td>OzoneLogoutSuccessHandler/constructor-arg/index=1</td>
+      <td>OzoneLogoutSuccessHandler/<br>constructor-arg/index=1</td>
       <td>Must point to the<br> CAS logout page.</td>
       <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLogoutLocation}
 <br><i>(e.g. https://servername:port/cas/logout)</i>
