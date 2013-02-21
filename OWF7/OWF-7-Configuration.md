@@ -513,25 +513,25 @@ All references to the CAS and OWF must match the settings of the current install
     <tr>
       <td>casProcessingFilterEntryPoint.loginUrl</td>
       <td>Must point to the<br> CAS login page.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLoginLocation} <br>(e.g. https://servername:port/cas/login)
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLoginLocation} <br><i>(e.g. https://servername:port/cas/login)</i>
 </td>
     </tr>
     <tr>
       <td>serviceProperties.Service </td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurityCheckLocation} <br>(e.g. https://servername:port /owf/j_spring_cas_security_check)
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.jSpringCasSecurity<br>CheckLocation} <br><i>(e.g. https://servername:port /owf/<br>j_spring_cas_security_check)</i>
 </td>
     </tr>
     <tr>
       <td>ticketValidatorFactory.casServiceUrl</td>
       <td>Must point to the<br> CAS server.</td>
       <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverName}
-<br>(e.g. https://servername:port/cas) </td>
+<br><i>(e.g. https://servername:port/cas)</i></td>
     </tr>
     <tr>
       <td>ticketValidatorFactory.proxyCallbackUrl</td>
       <td>Must point to the<br> OWF web server.</td>
-      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br>(e.g. https://servername:port/prefs/secure/receptor)
+      <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.owf.serverSecureReceptorLocation} <br><i>(e.g. https://servername:port/prefs/secure/receptor)</i>
 </td>
     </tr>
 </table>
@@ -548,7 +548,7 @@ All references to the CAS and OWF must match the settings of the current install
       <td>OzoneLogoutSuccessHandler/constructor-arg/index=1</td>
       <td>Must point to the<br> CAS logout page.</td>
       <td>https://${ozone.host}:${ozone.port}/<br>${ozone.cas.serverLogoutLocation}
-<br>(e.g. https://servername:port/cas/logout)
+<br><i>(e.g. https://servername:port/cas/logout)</i>
 </td>
     </tr>
 </table>
