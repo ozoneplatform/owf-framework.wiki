@@ -4,6 +4,7 @@ Understanding the **OWF user interface**; adding, deleting, modifying **widgets*
 * [[Toolbar|OWF-7-User-Toolbar]]
 * [[Widgets|OWF-7-User-Widgets]]
     * [[Removing, Renaming and Reordering|OWF-7-Users-Removing-Renaming-Reordering-Widgets]]
+    * [[Categorizing Widgets|OWF-7-User-Categorizing-Widgets]]
     * [[Accessing Marketplace|OWF-7-Users-Accessing-Marketplace]]
 * [[Dashboards|OWF-7-Users-Dashboards]]
 * [[Stacks|OWF-7-Users-Stacks]]
