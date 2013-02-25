@@ -58,4 +58,6 @@ Widgets that use the requested intent will appear under the heading “Current I
 
 [[Removing, Renaming, Reordering Widgets|OWF-7-Users-Removing-Renaming-Reordering-Widgets]]
 
+[[Categorizing Widgets|OWF-7-User-Categorizing-Widgets]]
+
 [[Accessing Widgets from <b>Marketplace</b>|OWF-7-Users-Accessing-Marketplace]]
