@@ -27,7 +27,7 @@ OWF provides two search options. From the Launch Menu, users can search using:
 
     * <b>Intents</b> – Clicking an intent will filter the Launch Menu to display only widgets that can send or receive that intent. For more information, see the **Widgets Intents (Widgets Launching Widgets)** section. Clicking an intent highlights it. To deselect it, click it again. This action removes the filter. 
 
-    * <b>Tags</b> – Displays all the tags that are associated with the user’s widgets in a tag cloud formation (Tags that are used more often are bigger.). Clicking a tag will filter the Launch Menu to display only widgets that use that tag. See the **Tags** section on the [Customizing Widgets](https://github.com/ozoneplatform/owf/wiki/OWF-7-User-Categorizing-Widgets) page.  
+    * <b>Tags</b> – Displays all the tags that are associated with the user’s widgets in a tag cloud formation (Tags that are used more often are bigger.). Clicking a tag will filter the Launch Menu to display only widgets that use that tag. See the **Tags** section on the [Categorizing Widgets](https://github.com/ozoneplatform/owf/wiki/OWF-7-User-Categorizing-Widgets) page.  
 
     * <b>Reset</b> – Clears all filters.  
 
