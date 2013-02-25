@@ -40,12 +40,12 @@ To launch a widget: First, open the Launch Menu by clicking the first button on 
 
 The Launch Menu includes a Favorites Pane, used for quick access to widgets, and several advanced searching features. 
 
-### Widgets Intents (Widgets launching widgets)
+### Widgets Intents (Widgets Launching Widgets)
 Widget Intents are the instructions for carrying out a widget’s intentions. One widget requests an action (Think of actions as verbs like view, share, edit, etc.) then another widget receives that request and performs the action. Intents build on OWF’s publish/subscribe feature by allowing users to choose the widget(s) that will use data. This binding capability enables two widgets to share data in a way that improves their function. 
 
 For example, the NYSE Widget charts data about the stock exchange. Some users may want to view that data as a Web page. This is possible if the NYSE Widget has an intent that tells it to send data to widgets that display data in a Web format. 
 
-> Note: Widgets may have multiple intents associated with them. Users cannot create Widget Intents. Administrators and developers (logged in as administrators) add widget intents through the OWF interface. Developers also add the intents through widget descriptor URLs. OWF follows standard Web Intent specifications documented at [Webintents.org](http://Webintents.org "Webintents.org").  
+> *Note: Widgets may have multiple intents associated with them. Users cannot create Widget Intents. Administrators and developers (logged in as administrators) add widget intents through the OWF interface. Developers also add the intents through widget descriptor URLs. OWF follows standard Web Intent specifications documented at [Webintents.org](http://Webintents.org "Webintents.org").*
 
 <b> How to use intents:</b>
 
