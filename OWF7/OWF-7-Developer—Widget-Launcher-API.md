@@ -49,7 +49,7 @@ To launch a widget, the developer must know the widget’s GUID. This walkthroug
         …
 ```
 
-See section 3.2: Alternative Ways to Find a Widget’s GUID for alternative ways to find a widget’s GUID.
+See the **Alternative Ways to Find a Widget’s GUID** section for alternative ways to find a widget’s GUID.
  
 **Step 5: Add Code to Launch the Widget**
 
