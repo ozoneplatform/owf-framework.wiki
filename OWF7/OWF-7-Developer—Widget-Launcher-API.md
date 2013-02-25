@@ -15,7 +15,7 @@ To demonstrate the Widget Launcher API, if a user only has a Channel Shouter on 
 
 **Step 1: Import the Correct JavaScript Files**
 
-The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Launcher API is described in the **Required Includes** section. 
+The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Launcher API is described in section 3.1: Required Includes. 
 
 **Step 2:**
 
@@ -49,7 +49,7 @@ To launch a widget, the developer must know the widget’s GUID. This walkthroug
         …
 ```
 
-See the **Alternative Ways to Find a Widget’s GUID** section for alternative ways to find a widget’s GUID.
+See section 3.2: Alternative Ways to Find a Widget’s GUID for alternative ways to find a widget’s GUID.
  
 **Step 5: Add Code to Launch the Widget**
 
