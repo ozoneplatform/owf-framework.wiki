@@ -15,7 +15,7 @@ To demonstrate the Widget Launcher API, if a user only has a Channel Shouter on 
 
 **Step 1: Import the Correct JavaScript Files**
 
-The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Launcher API is described in section 3.1: Required Includes. 
+The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Launcher API is described in the **Required Includes** section. 
 
 **Step 2:**
 
