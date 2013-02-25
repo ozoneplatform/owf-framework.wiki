@@ -281,7 +281,7 @@ The deployment method used depends on the Web application server. Usually it can
 
 **8. Testing the SecondTracker and Announcing Clock Widgets in OWF**
 
-  To launch and test the newly modified widgets, deploy them on OWF. For details, please see the **Walkthrough** section on the [Adding a Widget to OWF](OWF-7-Developer—Adding-a-Widget-to-OWF) page.
+  To launch and test the newly modified widgets, deploy them on OWF. For details, please see the Walkthrough section on the [Adding a Widget to OWF] (OWF-7-Developer—Adding-a-Widget-to-OWF) page.
 
 #3   Additional Considerations
 ##Channel Conventions
@@ -339,7 +339,7 @@ Two additional techniques that developers may wish to take into consideration ar
 Microsoft Internet Explorer 7 has a maximum URL length of 2,083 characters.
 See the the Microsoft knowledge base article for more information [http://support.microsoft.com/kb/208427](http://support.microsoft.com/kb/208427).
 
-Prior to OWF 5, this limit on the URL would also limit the maximum size of the Eventing message payload in Internet Explorer 7. However in the current version of OWF upgrades were made to allow more than 2000 characters to be sent. This was accomplished by breaking up the large messages into smaller chunks, each less than 2000 in size, and sending each chunk individually. This approach allows larger messages to be sent at the cost of performance. It is still recommeneded to follow guidelines in **Payload Conventions - Data Encoding and RESTful Eventing** section due to the concerns described in that section.
+Prior to OWF 5, this limit on the URL would also limit the maximum size of the Eventing message payload in Internet Explorer 7. However in the current version of OWF upgrades were made to allow more than 2000 characters to be sent. This was accomplished by breaking up the large messages into smaller chunks, each less than 2000 in size, and sending each chunk individually. This approach allows larger messages to be sent at the cost of performance. It is still recommeneded to follow guidelines in section 3.3: Payload Conventions - Data Encoding and RESTful Eventing due to the concerns described in that section.
 
 ##Eventing API Enhancements
 
