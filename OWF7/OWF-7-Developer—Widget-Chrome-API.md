@@ -55,7 +55,7 @@ The **WidgetChrome.gsp** uses the minified OWF bundle, which can be included fro
 
 Replace all occurrences of `https://servername:port` with the name of the server where OWF is running, for example, `https://www.yourcompany.com:8443`. 
 
-The minimum required include list needed to use the Widget State API is described in section 7.1: Using the Widget State API with the Widget Chrome API. 
+The minimum required include list needed to use the Widget State API is described in **Using the Widget State API with the Widget Chrome API**. 
 
 ```javascript
         {
