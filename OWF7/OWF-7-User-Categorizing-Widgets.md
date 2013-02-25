@@ -13,7 +13,7 @@ To add Tags to a widget:
 
 1.	From the toolbar, click the ![Settings Button](OWFImages/OWF7/settings_button_18px.png)  button and choose Widgets. This will open the Widget Settings window. 
 2.	Click the Tags column which will open a text box. 
-3.	Type the word that will be used to categorize widgets. (To add several Tags, separate them with commas. 
+3.	Type the word that will be used to categorize widgets. (To add several Tags, separate them with commas.) 
 4.	Click away from the text box, and then click OK. 
 
 For example, a user can tag widgets with the word “monitor.” When a user clicks on the word monitor in the tag cloud, only widgets with this tag will display in the center section of the Launch Menu.
