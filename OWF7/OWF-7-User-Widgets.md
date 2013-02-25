@@ -23,11 +23,11 @@ OWF provides two search options. From the Launch Menu, users can search using:
 *	<b>Advanced Search</b> – Collapsed by default, the advanced search features appear when a user clicks the arrow located in the center of the left side on the Launch Menu. The Advanced Search Panel includes several searching features:
     * <b>Advanced search box</b> – Searches widgets by name. Users can type multiple search queries into the box and they will display below the Search box. To use it, press enter after entering each search term. To remove a search term, click the red circle to the right of the term. To clear the entire search, click Reset at the bottom of the panel.
   
-    * <b>Groups</b> – Filter widgets by group, see section 3.3.2.2: Groups.
+    * <b>Groups</b> – Filter widgets by group, see the **Groups** section on the [Categorizing Widgets](https://github.com/ozoneplatform/owf/wiki/OWF-7-User-Categorizing-Widgets) page.
 
-    * <b>Intents</b> – Clicking an intent will filter the Launch Menu to display only widgets that can send or receive that intent, see section 3.2.1.1: Widgets Intents (Widgets launching widgets). Clicking an intent highlights it. To deselect it, click it again. This action removes the filter. 
+    * <b>Intents</b> – Clicking an intent will filter the Launch Menu to display only widgets that can send or receive that intent. For more information, see the **Widgets Intents (Widgets Launching Widgets)** section. Clicking an intent highlights it. To deselect it, click it again. This action removes the filter. 
 
-    * <b>Tags</b> – Displays all the tags that are associated with the user’s widgets in a tag cloud formation (Tags that are used more often are bigger.). Clicking a tag will filter the Launch Menu to display only widgets that use that tag. See section 3.3.2.1: Tags.  
+    * <b>Tags</b> – Displays all the tags that are associated with the user’s widgets in a tag cloud formation (Tags that are used more often are bigger.). Clicking a tag will filter the Launch Menu to display only widgets that use that tag. See the **Tags** section on the [Customizing Widgets](https://github.com/ozoneplatform/owf/wiki/OWF-7-User-Categorizing-Widgets) page.  
 
     * <b>Reset</b> – Clears all filters.  
 
