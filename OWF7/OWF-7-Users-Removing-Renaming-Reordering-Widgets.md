@@ -57,7 +57,7 @@ The custom widget titles only appear for the authenticated user’s instance of 
 
 ##Renaming a Widget Instance on a Dashboard
 
-It is possible for a dashboard to have multiple instances of the same widget open at the same time (unless the widget is a Singleton, see the Singleton Widgets section found on the [User Widgets](OWF-7-User-Widgets). Accordingly, a user may want to rename one or more instances of that widget. The title for each instance of an open widget on a dashboard is customizable per instance.
+It is possible for a dashboard to have multiple instances of the same widget open at the same time (unless the widget is a Singleton, see the **Singleton Widgets** section found on the [User Widgets](OWF-7-User-Widgets). Accordingly, a user may want to rename one or more instances of that widget. The title for each instance of an open widget on a dashboard is customizable per instance.
 The widget title can be edited by double-clicking the widget title in the widget header. The title will change to an input field where the user can modify it. Pressing enter on the keyboard or clicking anywhere on the dashboard will save the new title for the current instance. Regardless of the number of times the widget appears on the dashboard, the change will only impact that single widget.
 
 ![Renaming a Widget](OWFImages/OWf7/renaming_widget.png)

@@ -55,12 +55,12 @@ Desktop dashboard layouts, similar to the desktop on most personal computers, al
 
 ###Group Dashboards
 
-Group Dashboards allow members of a group to have identical copies of a dashboard. These dashboards are assigned to a group by an administrator. A user can customize their instance of the Group Dashboard. Those changes will ONLY affect that user’s instance of the dashboard. For information about restoring a dashboard to the current default Group Dashboard see section 4.7.2: Restoring Dashboard.
+Group Dashboards allow members of a group to have identical copies of a dashboard. These dashboards are assigned to a group by an administrator. A user can customize their instance of the Group Dashboard. Those changes will ONLY affect that user’s instance of the dashboard. For information about restoring a dashboard to the current default Group Dashboard see the **Restoring Dashboard** section.
 
 > _Note: If a Group Dashboard is deleted by an administrator, the users’ copies of that dashboard will remain available to each user. However, the ability to restore that dashboard will be removed because it will no longer be a Group Dashboard._
 
 ###Stack Dashboards
-A stack is a collection of dashboards and widgets. Users who receive a stack receive identical copies of the dashboards that are included in the stack. The dashboards are assigned to the stack by an administrator. A user can customize or delete their instance of the stack’s dashboards. Those changes will ONLY affect that user’s instance of the dashboards. For information about restoring a dashboard to the current default Group Dashboard see section 4.7.2: Restoring Dashboard.
+A stack is a collection of dashboards and widgets. Users who receive a stack receive identical copies of the dashboards that are included in the stack. The dashboards are assigned to the stack by an administrator. A user can customize or delete their instance of the stack’s dashboards. Those changes will ONLY affect that user’s instance of the dashboards. For information about restoring a dashboard to the current default Group Dashboard see the **Restoring Dashboard** section.
 
 > _Note: If a Stack or its dashboard are deleted by an administrator, the users’ copies of the stack, including its dashboards and widgets, will disappear._ 
 
@@ -109,15 +109,15 @@ When using the Dashboard Designer, there are two ways to divide the dashboard in
 
 There are currently five types of dashboard layouts. During the design process, any of the dashboard layouts can comprise a whole dashboard or a section of a dashboard:
 
-* ![Accordion Icon](OWFImages/OWF7/accordion_icon.png) -- Accordion Layout. See section 4.2.1: Accordion Dashboard Layouts for more details.
+* ![Accordion Icon](OWFImages/OWF7/accordion_icon.png) -- Accordion Layout. See **Accordion Dashboard Layouts** for more details.
 
-* ![Desktop Icon](OWFImages/OWF7/desktop_icon.png) -- Desktop Layout. See section 4.2.2:Desktop Dashboard Layouts for more details.
+* ![Desktop Icon](OWFImages/OWF7/desktop_icon.png) -- Desktop Layout. See **Desktop Dashboard Layouts** for more details.
 
-* ![Portal Icon](OWFImages/OWF7/portal_icon.png) -- Portal Layout. See section 4.2.3: Portal Dashboard Layouts for more details.
+* ![Portal Icon](OWFImages/OWF7/portal_icon.png) -- Portal Layout. See **Portal Dashboard Layouts** for more details.
 
-* ![Tabbed Icon](OWFImages/OWF7/tabbed_icon.png) -- Tabbed Layout. See section 4.2.4: Tabbed Dashboard Layouts for more details.
+* ![Tabbed Icon](OWFImages/OWF7/tabbed_icon.png) -- Tabbed Layout. See **Tabbed Dashboard Layouts** for more details.
 
-* ![Fit Icon](OWFImages/OWF7/fit_icon.png) -- Fit Layout. See section 4.2.5 Fit Dashboard for more details
+* ![Fit Icon](OWFImages/OWF7/fit_icon.png) -- Fit Layout. See **Fit Dashboard Layouts** for more details.
 
 ##5 Using the Dashboard Designer
 
@@ -177,7 +177,7 @@ To import a dashboard:
 Use the Dashboard Designer to assign layouts to sections of a dashboard. To add widgets to the dashboard:
 
 1.	Click the Switcher button on the toolbar to open the Switcher, select a dashboard to modify.
-2.	Open the Launch Menu and add widgets from the menu to the dashboard. To add widgets to a dashboard using keyboard navigation, see 7.2.2: Launch Menu Navigation. 
+2.	Open the Launch Menu and add widgets from the menu to the dashboard. To add widgets to a dashboard using keyboard navigation, see **Launch Menu Navigation** section on the [Keyboard Navigation](OWF-7-Users-Keyboard-Navigation). 
 
 ###Changing a Dashboard Layout
 If a user has set up a specific dashboard with all the widgets they need, but they would like to see the widgets displayed in a different layout, they can easily switch layouts.
@@ -223,7 +223,7 @@ To share a dashboard:
 1.	Click the Switcher button on the toolbar to open the Switcher, click the Manage button. 
 2.	Select a dashboard. The editing options will appear below the dashboard. 
 3.	Select the Share button. This action saves a JSON copy of the dashboard to the location where the user’s downloads are stored (frequently the computer desktop or a downloads folder in My Documents). 
-4.	Send the JSON file to another user. They can find instructions for adding the file to their instance of OWF in section 4.5.1: Importing a Dashboard.
+4.	Send the JSON file to another user. They can find instructions for adding the file to their instance of OWF in the **Importing a Dashboard** section.
 
 > _Note: Due to updates, OWF will not accept imported files created in versions earlier than OWF 6._  
 
@@ -248,7 +248,7 @@ To edit a dashboard:
 2.	Select a Dashboard and then click the Edit button below it. 
 3.	The Edit Dashboard will open. 
     * a.	Update the Title or Description
-    * b.	Click OK, this will load the Dashboard Designer, see Section 4.4.14.4.1   Dashboard Designer for instructions. 
+    * b.	Click OK, this will load the Dashboard Designer, see the **Dashboard Designer** section for instructions. 
 4.	Make changes then click the Save button. 
 
 ###Deleting a Dashboard
