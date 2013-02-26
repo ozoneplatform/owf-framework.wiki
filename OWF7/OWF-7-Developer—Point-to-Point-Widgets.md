@@ -11,7 +11,7 @@ A brief description of these two widgets and how they work together can be found
 
 **Figure: Color Server Widget**
 
-The Color Server Widget performs two functions, each shown in the code block which follows. The `getColors()`function returns a list of all supported colors. The second function, `changeColor(color)`, can change the background color. On load of this widget, both functions are registered via the `Ozone.eventing.clientInitialize()` function, enabling them to be called remotely. In the example below, they are be called by a user from the Color Client Widget shown in section 2: Color Client Widget.
+The Color Server Widget performs two functions, each shown in the code block which follows. The `getColors()`function returns a list of all supported colors. The second function, `changeColor(color)`, can change the background color. On load of this widget, both functions are registered via the `Ozone.eventing.clientInitialize()` function, enabling them to be called remotely. In the example below, they are be called by a user from the Color Client Widget shown in section 2: **Color Client Widget**.
 
 The code for the Color Server Widget is shown below:
 

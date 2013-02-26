@@ -80,7 +80,7 @@ OWF Development requires the use of the Java Development Kit (JDK), Apache Ant, 
 </table>
 </br>
 
-> *RubyGem is provided by the Ruby Installation. The Compass and Sass configuration is described in the Configuring Ruby Gems (Compass and Sass) section.
+> *RubyGem is provided by the Ruby Installation. The Compass and Sass configuration is described in the **Configuring Ruby Gems (Compass and Sass)** section.
 
 Obtain installation media and instructions for the various operating systems from the primary websites for each tool or trusted download source. The default locations are provided below. Also, install the tools in the order listed below. Once all tools have been installed, the following sections will describe how to configure the environment.
 
