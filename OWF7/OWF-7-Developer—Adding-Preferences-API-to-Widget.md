@@ -1,7 +1,7 @@
 # Adding the Preferences API to a Widget
 #1   Overview
 
-The OWF Preference JavaScript API provides a convenient mechanism for the widget developer to store user specific data to the OWF database. A user preference is simply a string value that is uniquely mapped to a user, name and namespace combination. In the walkthrough below, a military time checkbox will be added to the Announcing Clock widget developed in the **Walkthrough** section on the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page.  The state of this check box, whether it has been checked or not, is stored in a user preference. The following is a screenshot of this preference taken from OWF’s Preference dialog:
+The OWF Preference JavaScript API provides a convenient mechanism for the widget developer to store user specific data to the OWF database. A user preference is simply a string value that is uniquely mapped to a user, name and namespace combination. In the walkthrough below, a military time checkbox will be added to the Announcing Clock widget developed in the Walkthrough section on the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page.  The state of this check box, whether it has been checked or not, is stored in a user preference. The following is a screenshot of this preference taken from OWF’s Preference dialog:
 
 ![Preferences Dialog](OWFImages/OWF7/preferences_dialog.png)
 
@@ -47,7 +47,7 @@ If an error occurs, such as a *500: Internal Server Error*, the `onFailure` call
 
 #2   Walkthrough
 
-This walkthrough will expand on the **AnnouncingClock.html** widget created in the **Walkthrough** section on the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page, by adding a “Military Time” checkbox whose state is stored in the OWF database using the OWF preference JavaScript API.
+This walkthrough will expand on the **AnnouncingClock.html** widget created in the Walkthrough section on the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page, by adding a “Military Time” checkbox whose state is stored in the OWF database using the OWF preference JavaScript API.
 
 **Step 1: Copy over Dojo’s window name transport**
 
