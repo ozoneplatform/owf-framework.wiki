@@ -92,7 +92,7 @@ This walkthrough uses Flex Channel Listener and Flex Channel Shouter example wid
 
 This includes:
 
-* Files mentioned in section 8.3.1: Required Includes
+* Files mentioned in the **Required Includes** section on the [Widget Drag and Drop API](OWF-7-Developer—Widget-Drag-and-Drop-API) page.
 * `DragAndDropSupport.as` action script file that enables drag and drop in Flex widgets. 
 
  A. Find it in the `etc/widget/flash-dragAndDrop/ozone/owf/dd/DragAndDropSupport` directory.
