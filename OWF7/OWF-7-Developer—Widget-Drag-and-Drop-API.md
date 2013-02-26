@@ -12,7 +12,7 @@ As shown in the image below, Channel Shouter now has a ![Channel Shouter](OWFIma
 #2   Walkthrough
 **Step 1: Import the Proper JavaScript Files**
 
-The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Drag and Drop API is described in section 3.1: Required Includes.
+The **ChannelListener.gsp** and **ChannelShouter.gsp** use the maximum JavaScript import list. However, the minimum required include list needed to use the Widget Drag and Drop API is described in the **Required Includes** section.
 
 **Step 2: Add Code to Initialize Eventing and Widget Drag and Drop API for Channel Shouter**
 
