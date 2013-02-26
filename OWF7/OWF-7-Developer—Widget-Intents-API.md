@@ -87,7 +87,7 @@ The example below displays an intent that graphs a stock price. Once a receiving
         …
 ```
 
-Use the Widget Editor in the user interface to add, edit or remove widget intents, see the **Creating Descriptor Files for Widgets** section found on the [Adding a Widget to OWF](OWF-7-Developer—Adding-a-Widget-to-OWF) page.. Any widget can receive an Intent by calling the `OWF.Intents.receive` method. This method takes two arguments: 
+Use the Widget Editor in the user interface to add, edit or remove widget intents, see the **Creating Descriptor Files for Widgets** section found on the [Adding a Widget to OWF](OWF-7-Developer—Adding-a-Widget-to-OWF) page. Any widget can receive an Intent by calling the `OWF.Intents.receive` method. This method takes two arguments: 
 
 1. The first argument is **an Intent**. An Intent is simply an object describing an action and a data type. The action should be a verb describing what the user is trying to do (i.e. plot, pan, zoom, view, graph, etc.). The data type should describe what type of data is being acted upon. 
  
