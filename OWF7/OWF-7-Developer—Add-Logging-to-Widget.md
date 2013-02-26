@@ -12,7 +12,7 @@ The OZONE Widget Framework (OWF) supports diagnostic and error logging at a numb
 
 #2   Walkthrough
 
-This walkthrough will go through the process of enabling OWF console logging and adding log messages to the Announcing Clock widget initially created in the Walkthrough section of the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page.
+This walkthrough will go through the process of enabling OWF console logging and adding log messages to the Announcing Clock widget initially created in the **Walkthrough** section of the [Creating a Widget](OWF-7-Developer—Creating-a-Widget) page.
 
 **Step 1: Import the Proper JavaScript Files**
 
@@ -46,7 +46,7 @@ By default, logging is disabled throughout OWF. To enable logging, add the follo
 
 The method `OWF.Log.setEnabled(true)` is defined in the **log.js** file that was imported in Step 1. It is this method which turns on the logging functionality. 
 
-The log messages will be written to the appender, which in this case is a pop-up window that launches within OWF. The `setThreshold` method is defined in the **log4javascript.js** file that was imported in Step 1 of this overview, and is responsible for setting the logging level. There are six levels of logging. These levels are described in the table in section 3.1: Logging Levels.
+The log messages will be written to the appender, which in this case is a pop-up window that launches within OWF. The `setThreshold` method is defined in the **log4javascript.js** file that was imported in Step 1 of this overview, and is responsible for setting the logging level. There are six levels of logging. These levels are described in the table in the **Logging Levels** section.
 
 The logging script is shown below in its entirety:
 
