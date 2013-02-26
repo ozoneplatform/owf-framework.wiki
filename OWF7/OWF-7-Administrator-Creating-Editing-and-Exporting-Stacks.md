@@ -67,7 +67,7 @@ To retrieve the latest stack descriptor data:
 3.	Click Load. The Widget Editor will automatically refresh and display the most recent widget descriptor data. 
 4.	Click Apply. 
 
-Administrator can edit their copy of the stack by following the steps outlined in section 4.6.2: Editing Stacks.
+Administrator can edit their copy of the stack by following the steps outlined in the **Editing Stacks** section.
 
 ###Exporting Stacks
 Administrators have the ability to export and save stack data as a descriptor file. An administrator or developer must host the descriptor file in a Web-accessible location to share the file with other administrators. Sharing a stack descriptor URL allows administrators on different OWF systems to have a copy of the same stack.

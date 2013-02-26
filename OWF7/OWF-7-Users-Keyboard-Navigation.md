@@ -324,13 +324,13 @@ To edit a dashboard:
 4.	The Edit Dashboard window will open. Tab to change or review the dashboard Title or Description in the Edit Dashboard window, then select OK and press enter.
 5.	The Dashboard Designer will launch. The Horizontal Divider, the first tool in the right-side panel, will be selected. Use tab to move through the panel. 
 <br>To add a divider or layout to the dashboard:
-    * a)	Select a Divider or Layout.
-    * b)	Press enter, this will move focus to the grid. If the selected Divider or Layout is the first element on the page, it will automatically divide the screen or become the layout. If the dashboard is already divided, tab through the sections to focus them. 
-    * c)	Press enter to add the Divider or Layout to the dashboard. 
+    * A.	Select a Divider or Layout.
+    * B.	Press enter, this will move focus to the grid. If the selected Divider or Layout is the first element on the page, it will automatically divide the screen or become the layout. If the dashboard is already divided, tab through the sections to focus them. 
+    * C.	Press enter to add the Divider or Layout to the dashboard. 
 6.	After completing edits, tab to the Save button and press enter.
 7.	To add widgets to the dashboard:  
-    * a)	Select the dashboard from the Switcher (Alt + Shift + C).
-    * b)	Use the Launch Menu (Alt + Shift + Q) to add widgets to the dashboard. See section 7.2.2: Launch Menu Navigation for keyboard instructions.
+    * A.	Select the dashboard from the Switcher (Alt + Shift + C).
+    * B.	Use the Launch Menu (Alt + Shift + Q) to add widgets to the dashboard. See the **Launch Menu Navigation** section for keyboard instructions.
 
 ##Deleting a Dashboard
 To delete a dashboard: 
