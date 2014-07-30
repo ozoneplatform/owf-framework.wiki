@@ -5,7 +5,7 @@ Creating, editing and deleting a stack is similar to creating, editing and delet
 
 From a user’s standpoint:
 
-* Users can **customize**, **restore** and **delete** any stack assigned to them. Those changes will ONLY affect that user’s copy of the stack. Like group dashboards, users can return their stack to the current state of the stack by clicking the ![Restore](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/Restore_icon.png) button (found by clicking Manage on the Switcher, then choosing a stack). 
+* Users can **customize**, **restore** and **delete** any stack assigned to them. Those changes will ONLY affect that user’s copy of the stack. Like group dashboards, users can return their stack to the current state of the stack by clicking the ![Restore](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/restore_icon.png) button (found by clicking Manage on the Switcher, then choosing a stack).
 * If a stack is deleted by an administrator, the user will no longer have a copy of the stack and the dashboards and widgets included in the stack.
 * Users cannot delete individual stack dashboards.
 * If an administrator changed the stack and the content of its dashboards after it was added to a user’s instance of OWF, the current state of the stack may be different than the one that originally appeared on the user’s Switcher. 

@@ -211,10 +211,10 @@ Starting with OWF 7, users can Create, Edit, Delete and Share dashboards from th
 
 The Manage button allows users to:
 
-* ![Share icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/Share_icon.png) - Share the dashboard JSON files 
-* ![Restore icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/Restore_icon.png) - Restore a dashboard to its default state. 
-* ![Edit icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/Edit_icon.png) - Edit existing dashboards (Edits include adding panels and layout types on a dashboard as well as changing the dashboard title and description). 
-* ![Delete icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/Delete_icon.png) - Delete dashboards.
+* ![Share icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/share_icon.png) - Share the dashboard JSON files
+* ![Restore icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/restore_icon.png) - Restore a dashboard to its default state.
+* ![Edit icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/edit_icon.png) - Edit existing dashboards (Edits include adding panels and layout types on a dashboard as well as changing the dashboard title and description).
+* ![Delete icon](https://github.com/ozoneplatform/owf/wiki/OWFImages/OWF7/delete_icon.png) - Delete dashboards.
 
 ###Sharing a Dashboard
 
