@@ -1,4 +1,3 @@
-* [[Home|Home]]
 * [[Build Instructions|Build-Instructions-Home]]
     * [[Overview and Tested Browsers|OWF-Overview]]
 * [[User's Guide|User's-Guide-Home]]
