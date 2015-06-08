@@ -9,7 +9,7 @@ You need the maven dependencies to run the grails application and anything beyon
 
 2. If you have access to the DI2E project the old versions of the plugins are available there, you can either try to hook them into the project by adding a `mavenRepo ...` line to `BuildConfig.groovy` or you can download the dependency and move it to your `~/.m2/repositories` folder directly and it should pull that when you build.
 
-3. You can add `mavenRepo 'http://gossnexus01:8081/nexus/content/groups/public' to your `BuildConfig.groovy` to build from there.
+3. You can add `mavenRepo 'http://gossnexus01:8081/nexus/content/groups/public'` to your `BuildConfig.groovy` to build from there.
 
 
 Options (Ivy Dependencies):
