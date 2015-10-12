@@ -11,7 +11,7 @@ The OWF GitHub Wiki provides resources for the following types of users:
 
  
 ##Getting Started
-[Build Instructions](https://github.com/ozoneplatform/owf/wiki/Build-Instructions-Home)<br>
+[Build Instructions](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Build%20Instructions.pdf)<br>
 The Build Instructions describe the installation and build base for the project.
 
 [[Tested Browsers|OWF-Overview]]<br>
@@ -20,25 +20,25 @@ The Ozone Quality Assurance Team tests OWF against the listed browsers.
 [OWF Release Notes] (https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OZONE%20Release%20Notes.pdf)
 
 ##User's Guide
-[User's Guide](https://github.com/ozoneplatform/owf/wiki/User's-Guide-Home)<br> 
-The User's Guide provides basic instructions for using OWF specifically widgets, dashboards, stacks and Marketplace. 
+[User's Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20User's%20Guide.pdf)<br> 
+The User's Guide provides basic instructions for using OWF specifically widgets, dashboards and Marketplace. 
 
 ## Administrating OWF
-[Administrator's Guide](https://github.com/ozoneplatform/owf/wiki/Administrator's-Guide-Home)<br>
-The Administrator's Guide explains how to create and maintain widget, user, group and stack data in OWF as well as connecting to Marketplace(s).
+[Administrator's Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Administrator's%20Guide.pdf)<br>
+The Administrator's Guide explains how to create and maintain widget, user and group data in OWF as well as connecting to Marketplace(s).
 
-## Configuring OWF 7
-[Configuration Guide](https://github.com/ozoneplatform/owf/wiki/Configuration-Guide-Home)<br>
+## Configuring OWF
+[Configuration Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Configuration%20Guide.pdf)<br>
 The Configuration Guide explains basic OWF architectures, and provides instructions to install and customize the application.
 
-[Upgrade Instructions](https://github.com/ozoneplatform/owf/wiki/Upgrade-Instructions-Home)<br>
-Information about upgrading from earlier versions of OWF. 
+[Upgrade Instructions--Appendix A of OWF Configuration Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Configuration%20Guide.pdf)<br>
+You'll find instructions for upgrading from earlier versions of OWF in the Appendix A of the Configuration Guide. 
 
-[Configuring Help Content](https://github.com/ozoneplatform/owf/wiki/OWF-7-Instructions-for-Configuring-Help-Content)<br>
+[Configuring Help Content](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/Instructions%20for%20Configuring%20Help%20Content.pdf)<br>
 A one-page overview explaining how to configure help within OWF. 
 
 ##Developing Widgets for OWF
-[Widget Developer's Guide](https://github.com/ozoneplatform/owf/wiki/Widget-Developer's-Guide-Home)<br>
+[Widget Developer's Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Developer's%20Guide.pdf)<br>
 The Developer's Guide provides instructions for creating, customizing and integrating widgets into OWF. 
 
 ##Contact Information and Community Support FAQs
