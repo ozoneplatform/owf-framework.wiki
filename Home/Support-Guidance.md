@@ -4,9 +4,9 @@
 
 [ozoneplatform-users](https://groups.google.com/forum/?fromgroups#!forum/ozoneplatform-users) : This list is for users, for questions about the platform, for feature requests, for discussions about the platform and its roadmap, etc.
 
-[ozoneplatform-dev](https://groups.google.com/forum/?fromgroups#!forum/ozoneplatform-dev) : This list is for the development community interested in extending or contributing to the platform.
+[ozoneplatform-dev](https://groups.google.com/forum/?fromgroups#!forum/ozoneplatform-dev) : This list was for the development community interested in extending or contributing to the platform. It is deprecated. However, if you had access to it, you can view old posts as they have not been deleted. 
 
-[ozoneplatform-announcements](https://groups.google.com/forum/?fromgroups#!forum/ozoneplatform-announce) : This list is for announcements as new versions are released, technology refreshes are performed, or other relevant information as needed to be released.
+[ozoneplatform-announcements](https://groups.google.com/forum/?fromgroups#!forum/ozoneplatform-announce) : This list was used to announce new versions and releases. Since moving to an open source environment this group is no longer used. 
  
 ### OWF GOSS Board
 OWF started as a project at a single US Government agency, but developed into a collaborative project spanning multiple federal agencies.  Overall project direction is managed by "The OWF Government Open Source Software Board"; i.e. what features should the core team work on next, what patches should get accepted, etc.  Gov't agencies wishing to be represented on the board should check http://owfgoss.org for more details.  Membership on the board is currently limited to Government agencies that are using OWF and have demonstrated willingness to invest their own energy and resources into developing it as a shared resource of the community.  At this time, the board is not considering membership for entities that are not US Government Agencies, but we would be willing to discuss proposals.
