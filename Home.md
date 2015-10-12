@@ -17,7 +17,7 @@ The Build Instructions describe the installation and build base for the project.
 [[Tested Browsers|OWF-Overview]]<br>
 The Ozone Quality Assurance Team tests OWF against the listed browsers.
 
-[[OWF 7 Release Notes|OWF-7-Release-Notes]]
+[OWF Release Notes] (https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OZONE%20Release%20Notes.pdf)
 
 ##User's Guide
 [User's Guide](https://github.com/ozoneplatform/owf/wiki/User's-Guide-Home)<br> 
