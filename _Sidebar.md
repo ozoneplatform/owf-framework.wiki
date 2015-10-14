@@ -1,6 +1,6 @@
 * [[Build Instructions|Build-Instructions-Home]]
     * [[Overview and Tested Browsers|OWF-Overview]]
-* [User's Guide|https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20User's%20Guide.pdf]
+* [[User's Guide|https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20User's%20Guide.pdf]]
 * [[Administrator's Guide|Administrator's-Guide-Home]]
 * [[Configuration Guide|Configuration-Guide-Home]]
     * [[Upgrade Instructions|Upgrade-Instructions-Home]]
