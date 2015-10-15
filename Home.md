@@ -11,7 +11,7 @@ The OWF GitHub Wiki provides resources for the following types of users:
 
  
 ##Getting Started
-[Build Instructions](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Build%20Instructions.pdf)<br>
+[[Build Instructions|Build-Instructions-Home]]<br>
 The Build Instructions describe the installation and build base for the project.
 
 [[Tested Browsers|OWF-Overview]]<br>
