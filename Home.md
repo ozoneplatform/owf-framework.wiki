@@ -23,7 +23,7 @@ The Ozone Quality Assurance Team tests OWF against the listed browsers.
 [User's Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20User's%20Guide.pdf)<br> 
 The User's Guide provides basic instructions for using OWF specifically widgets, dashboards and Marketplace. 
 
-## Administrating OWF
+## Administering OWF
 [Administrator's Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Administrator's%20Guide.pdf)<br>
 The Administrator's Guide explains how to create and maintain widget, user and group data in OWF as well as connecting to Marketplace(s).
 
