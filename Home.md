@@ -28,6 +28,9 @@ The User's Guide provides basic instructions for using OWF specifically widgets,
 The Administrator's Guide explains how to create and maintain widget, user and group data in OWF as well as connecting to Marketplace(s).
 
 ## Configuring OWF
+[Quick Start Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Quick%20Start%20Guide.pdf)
+The Quick Start Guide provides brief instructions for developers who want to quickly configure a local instance of OWF.  
+
 [Configuration Guide](https://github.com/ozoneplatform/owf-omp-docs/blob/master/OZONE%20Guides/OWF%20Configuration%20Guide.pdf)<br>
 The Configuration Guide explains basic OWF architectures, and provides instructions to install and customize the application.
 
