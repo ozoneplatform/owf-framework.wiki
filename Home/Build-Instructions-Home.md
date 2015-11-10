@@ -29,7 +29,7 @@ OWF Development requires the use of the Java Development Kit (JDK), Apache Ant, 
 
 | Application  	| JDK	|ANT	| Ant Contrib	| Grails| Ruby	|Compass	|SASS*	| Groovy										|	
 | -------------	| ------|-------|---------------| ------| ----- |---------	|-------|-----------									|	
-| OWF 7.17.0	|1.8	|1.8.4	| 		-	 	|2.4.0	|1.9.2	|0.11.7		|3.1.3	|2.3.0 (included with Grails) (1.8.8 for OWF)	|
+| OWF 7.17.0	|1.8	|1.8.4	| 		-	 	|2.4.2	|1.9.2	|0.11.7		|3.1.3	|2.3.0 (included with Grails) (1.8.8 for OWF)	|
 | OWF 7.16.0	|1.7	|1.8.4	| 	1.0b3	 	|2.3.7	|1.9.2	|0.11.7		|3.1.3	|2.1.9 (included with Grails) (1.8.8 for OWF)	|
 | OWF 7 		|1.6	|1.8.3	| 	1.0b3	 	|1.3.7	|1.9.2	|0.11.3		|3.1.3	|1.8.8 											|
 | OWF 6 		|1.6	|1.8	| 	1.0b3	 	|1.3.7	|1.9.2	|0.11.3		|3.1.3	|1.8.8 											|
