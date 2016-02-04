@@ -74,7 +74,7 @@ Configuring the required Ruby gems cannot happen until you set the environmental
         Installing RDoc documentation for sass-3.1.3...
         C:\Users\myusername>
 
-3. Then run `gem install compass --version 0.11.3`
+3. Then run `gem install compass --version 0.11.7`
 4. Your response should be similar to:
 
         C:\Users\myusername>gem install compass --version 0.11.7
