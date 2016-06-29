@@ -16,7 +16,7 @@ This walkthrough will go through the process of creating a new widget called Sec
 
 1. **Copy relay file**
  
-  (OPTIONAL - this step is only necessary if you intend to support IE7) From the unzipped bundle, go to the `\javascript\eventing` folder, and copy the file **rpc_relay.uncompressed.html**. Paste it into the `owf-server-bundle\samples\html-widget\src\main\webapp` folder. 
+  *(OPTIONAL - this step is only necessary if you intend to support IE7)* From the unzipped bundle, go to the `\javascript\eventing` folder, and copy the file **rpc_relay.uncompressed.html**. Paste it into the `owf-server-bundle\samples\html-widget\src\main\webapp` folder. 
 
 2. **Create the SecondTracker Widget**
 
