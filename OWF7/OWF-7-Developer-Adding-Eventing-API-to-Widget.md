@@ -16,7 +16,7 @@ This walkthrough will go through the process of creating a new widget called Sec
 
 1. **Copy relay file**
  
-  From the unzipped bundle, go to the `\javascript\eventing` folder, and copy the file **rpc_relay.uncompressed.html**. Paste it into the `owf-server-bundle\samples\html-widget\src\main\webapp` folder. 
+  (OPTIONAL - this step is only necessary if you intend to support IE7) From the unzipped bundle, go to the `\javascript\eventing` folder, and copy the file **rpc_relay.uncompressed.html**. Paste it into the `owf-server-bundle\samples\html-widget\src\main\webapp` folder. 
 
 2. **Create the SecondTracker Widget**
 
@@ -128,7 +128,7 @@ This walkthrough will go through the process of creating a new widget called Sec
 
  The code above performs several functions:  
 
-    A. The `relayFile` is configured by setting **OWF.relayFile** to the location of the file. (In the above example **owf-sample-html** is assumed to be the root context.) The developer must replace `/owf-sample-html/js/eventing` with the correct relative location of the **rpc_relay.uncompressed.html** file (see the note below for more information).
+    A. The `relayFile` is configured by setting **OWF.relayFile** to the location of the file. (In the above example **owf-sample-html** is assumed to be the root context.) The developer must replace `/owf-sample-html/js/eventing` with the correct relative location of the **rpc_relay.uncompressed.html** file (see the note below for more information).  Note again that the relay file is only necessary for supporting IE7.  This line can be omitted for widgets that do not support IE7.
 
     > _Note: Pay attention to the OWF relay file argument. In order to work correctly, the relay **file must be specified with full location details, but without a fully qualified path**. In the case where the relay is residing at **http://server/path/relay.html**, the path used must be from the context root of the local widget. In this case, it would be **/path/relay.html**. Do not include the protocol._
 
