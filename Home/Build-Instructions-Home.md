@@ -34,7 +34,8 @@ OWF Development requires the use of the Java Development Kit (JDK), Apache Ant, 
 | OWF 7 		|1.6	|1.8.3	| 	1.0b3	 	|1.3.7	|1.9.2	|0.11.3		|3.1.3	|1.8.8 											|
 | OWF 6 		|1.6	|1.8	| 	1.0b3	 	|1.3.7	|1.9.2	|0.11.3		|3.1.3	|1.8.8 											|
 | OWF 5 		|1.6	|1.8	| 		-	 	|1.3.7	|1.8.7	|0.11.3		|3.1.3	| 		-	 									|			
-| OWF 4 		|1.6	|1.7	| 		-	 	|1.3.7	|1.8.7	|0.11.3		|3.1.3	| 		-	 									|								
+| OWF 4 		|1.6	|1.7	| 		-	 	|1.3.7	|1.8.7	|0.11.3		|3.1.3	| 		-	 									|
+
 Obtain installation media and instructions for the various operating systems from the primary websites for each tool or trusted download source. The default locations are provided below. Also, install the tools in the order listed below. Once all tools have been installed, the following sections will describe how to configure the environment.
 
 ####Table: Tool Provider Websites
