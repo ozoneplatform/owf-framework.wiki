@@ -1,3 +1,12 @@
+# Example Map Widget requires API key
+
+As of June 11, 2018, using the example Map Widget requires a valid API key for Google Maps.
+
+Please see the following page for usage instructions:
+
+https://github.com/ozoneplatform/owf-framework/wiki/Example-Map-Widget-API-Key
+
+
 # Build Fails on Dependencies from owfgoss.org
 
 Older versions of the code will now fail to compile and build due to their reliance on the GOSS infrastructure. The latest versions of the grails plugins necessary have been migrated over to maven central and therefore should get pulled automatically, the problem occurs when the dependency version in whatever version you're building hasn't been moved to maven central. 
